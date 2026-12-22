@@ -1,0 +1,86 @@
+{
+  "schema": [
+    {
+      "name": "playerMaxHealth",
+      "type": "number",
+      "label": "Player Max Health",
+      "default": 100,
+      "min": 50,
+      "max": 200,
+      "step": 10
+    },
+    {
+      "name": "playerWalkSpeed",
+      "type": "number",
+      "label": "Player Walk Speed",
+      "default": 140,
+      "min": 90,
+      "max": 240,
+      "step": 10
+    },
+    {
+      "name": "magazineSize",
+      "type": "number",
+      "label": "Magazine Size",
+      "default": 12,
+      "min": 6,
+      "max": 24,
+      "step": 2
+    },
+    {
+      "name": "bulletDamage",
+      "type": "number",
+      "label": "Bullet Damage",
+      "default": 24,
+      "min": 12,
+      "max": 60,
+      "step": 4
+    },
+    {
+      "name": "flashlightRange",
+      "type": "number",
+      "label": "Flashlight Range",
+      "default": 440,
+      "min": 260,
+      "max": 640,
+      "step": 20
+    },
+    {
+      "name": "baseSpawnInterval",
+      "type": "number",
+      "label": "Base Spawn Interval",
+      "default": 2.35,
+      "min": 1.0,
+      "max": 4.5,
+      "step": 0.15
+    },
+    {
+      "name": "dropChance",
+      "type": "number",
+      "label": "Drop Chance",
+      "default": 0.42,
+      "min": 0.1,
+      "max": 0.9,
+      "step": 0.04
+    },
+    {
+      "name": "defaultMusicVolume",
+      "type": "number",
+      "label": "Default Music Volume",
+      "default": 0.14,
+      "min": 0,
+      "max": 1,
+      "step": 0.02
+    }
+  ],
+  "values": {
+    "playerMaxHealth": 100,
+    "playerWalkSpeed": 140,
+    "magazineSize": 12,
+    "bulletDamage": 24,
+    "flashlightRange": 440,
+    "baseSpawnInterval": 2.35,
+    "dropChance": 0.42,
+    "defaultMusicVolume": 0.14
+  }
+}
